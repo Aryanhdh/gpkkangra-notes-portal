@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aryanhdh.github.io/gpkkangra-notes-portal/sitemap.xml

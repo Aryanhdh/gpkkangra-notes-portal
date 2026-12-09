@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-base="/gpkkangra-notes-portal/">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — GP Kangra Notes</title>
+<meta name="description" content="That page does not exist. Browse departments and semesters to find notes for Government Polytechnic Kangra.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3a642c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)">
+
+<link rel="icon" href="/gpkkangra-notes-portal/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/gpkkangra-notes-portal/manifest.webmanifest">
+<link rel="stylesheet" href="/gpkkangra-notes-portal/assets/css/app.css">
+<script>
+  try {
+    var t = localStorage.getItem('theme');
+    document.documentElement.dataset.theme =
+      t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  } catch (e) { document.documentElement.dataset.theme = 'light'; }
+</script>
+<script src="/gpkkangra-notes-portal/assets/js/app.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/gpkkangra-notes-portal/index.html">
+      <span class="brand__mark" aria-hidden="true">GPK</span>
+      <span class="brand__text">
+        <span class="brand__name">GP Kangra Notes</span>
+        <span class="brand__sub">Student Resource Portal</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a class="nav__link" href="/gpkkangra-notes-portal/index.html">Home</a>
+      <a class="nav__link" href="/gpkkangra-notes-portal/browse.html">Departments</a>
+      <a class="nav__link" href="/gpkkangra-notes-portal/about.html">About</a>
+      <a class="nav__link" href="/gpkkangra-notes-portal/contribute.html">Contribute</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="search-trigger" id="search-trigger" type="button" aria-label="Search subjects">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="search-trigger__label">Search</span>
+        <kbd>/</kbd>
+      </button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container container--narrow section text-center">
+    <p class="page-head__eyebrow">Error 404</p>
+    <h1>This page doesn't exist</h1>
+    <p class="page-head__lede" style="margin-inline:auto">
+      The link may be from the old version of this site. Everything has moved —
+      pick your department below, or search for a subject by name.
+    </p>
+    <p class="cluster mt-6" style="justify-content:center">
+      <a class="btn btn--primary" href="/gpkkangra-notes-portal/browse.html">Browse departments</a>
+      <a class="btn btn--secondary" href="/gpkkangra-notes-portal/index.html">Go home</a>
+    </p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> GP Kangra Notes.</p>
+      <p>Kangra, Himachal Pradesh</p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="search-dialog" id="search-dialog" aria-label="Search subjects">
+  <div class="search-dialog__head">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="search-input" type="search" placeholder="Search subjects and departments…" autocomplete="off" aria-label="Search subjects" aria-controls="search-results">
+  </div>
+  <ul class="search-results" id="search-results" role="listbox" aria-label="Search results"></ul>
+  <div class="search-dialog__foot">
+    <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+    <span><kbd>↵</kbd> open</span>
+    <span><kbd>Esc</kbd> close</span>
+  </div>
+</dialog>
+
+</body>
+</html>

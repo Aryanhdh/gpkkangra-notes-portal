@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-base="./">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contribute Notes — GP Kangra Notes</title>
+<meta name="description" content="Share your semester notes, syllabus or practical files with other Government Polytechnic Kangra students. Two ways to contribute: send a link, or open a pull request.">
+<meta name="theme-color" content="#3a642c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GP Kangra Notes">
+<meta property="og:title" content="Contribute Notes — GP Kangra Notes">
+<meta property="og:description" content="Share your semester notes with other GP Kangra students.">
+<meta property="og:image" content="https://aryanhdh.github.io/gpkkangra-notes-portal/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/app.css">
+<script>
+  try {
+    var t = localStorage.getItem('theme');
+    document.documentElement.dataset.theme =
+      t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  } catch (e) { document.documentElement.dataset.theme = 'light'; }
+</script>
+<script src="assets/js/app.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">GPK</span>
+      <span class="brand__text">
+        <span class="brand__name">GP Kangra Notes</span>
+        <span class="brand__sub">Student Resource Portal</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a class="nav__link" href="index.html">Home</a>
+      <a class="nav__link" href="browse.html">Departments</a>
+      <a class="nav__link" href="about.html">About</a>
+      <a class="nav__link" href="contribute.html">Contribute</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="search-trigger" id="search-trigger" type="button" aria-label="Search subjects">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="search-trigger__label">Search</span>
+        <kbd>/</kbd>
+      </button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container container--narrow">
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><span aria-current="page">Contribute</span></li>
+      </ol>
+    </nav>
+
+    <div class="page-head">
+      <span class="page-head__eyebrow">Help out</span>
+      <h1>Share your notes</h1>
+      <p class="page-head__lede">
+        Most of this site is still empty. Every set of notes you share saves the next
+        batch a scramble the night before an exam.
+      </p>
+    </div>
+
+    <div class="prose">
+
+      <h2>The quick way — send a link</h2>
+      <ol class="steps">
+        <li>
+          <div>
+            <h3 class="card__title">Upload your file</h3>
+            <p class="text-muted">Put the PDF or scan on MEGA, Google Drive or any host that gives a public link.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3 class="card__title">Note what it is</h3>
+            <p class="text-muted">Department, semester, subject, and whether it is notes, syllabus, practicals or a question paper.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3 class="card__title">Send it over</h3>
+            <p class="text-muted">Open an issue on the repository with the link and those details. It gets added to the catalog.</p>
+          </div>
+        </li>
+      </ol>
+
+      <p class="cluster mt-6">
+        <a class="btn btn--primary" href="https://github.com/Aryanhdh/gpkkangra-notes-portal/issues/new" rel="noopener">
+          Open an issue
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+        </a>
+        <a class="btn btn--secondary" href="https://github.com/Aryanhdh/gpkkangra-notes-portal" rel="noopener">View the repository</a>
+      </p>
+
+      <h2>The direct way — edit the catalog</h2>
+      <p>
+        Every subject and file on this site comes from a single file:
+        <code class="code-chip">data/catalog.json</code>. There is no build step and no
+        HTML to touch. Add an entry, open a pull request, and it appears on the site.
+      </p>
+
+      <p>To add a file to a subject that already exists, add one object to its <code class="code-chip">resources</code> array:</p>
+      <pre style="overflow-x:auto;padding:var(--sp-4);background:var(--bg-sunken);border:1px solid var(--border);border-radius:var(--radius);font-size:var(--step--1)"><code>{
+  "type": "notes",
+  "label": "Unit 3 Notes",
+  "host": "mega",
+  "url": "https://mega.nz/file/..."
+}</code></pre>
+
+      <p>
+        <strong>type</strong> is one of <code class="code-chip">notes</code>,
+        <code class="code-chip">syllabus</code>, <code class="code-chip">practical</code> or
+        <code class="code-chip">paper</code> — it picks the icon and colour.
+        <strong>label</strong> is what students see.
+      </p>
+
+      <p>To add a whole new subject, add an object to the right semester's <code class="code-chip">subjects</code> array:</p>
+      <pre style="overflow-x:auto;padding:var(--sp-4);background:var(--bg-sunken);border:1px solid var(--border);border-radius:var(--radius);font-size:var(--step--1)"><code>{
+  "id": "mos",
+  "name": "Microprocessors and Microcontrollers",
+  "code": "MPMC",
+  "resources": []
+}</code></pre>
+
+      <p class="text-muted">
+        Keep <code class="code-chip">id</code> short and lowercase — it becomes part of the
+        page URL. An empty <code class="code-chip">resources</code> array is fine; the subject
+        will show as listed but not yet filled in.
+      </p>
+
+      <h2>What makes a good contribution</h2>
+      <ul>
+        <li>Readable scans — straight, in focus, and the whole page in frame.</li>
+        <li>Complete units rather than a few loose pages, where you can manage it.</li>
+        <li>A clear label, so people know what they are downloading before they click.</li>
+        <li>Your own notes, or material you have the right to share.</li>
+      </ul>
+
+      <h2>Please don't upload</h2>
+      <ul>
+        <li>Copyrighted textbooks or paid course material.</li>
+        <li>Anything with personal information — roll numbers, phone numbers, addresses.</li>
+        <li>Files that need a login or expire after a few days.</li>
+      </ul>
+
+      <p class="mt-7">
+        Own something listed here and want it taken down? Open an issue and it will be
+        removed.
+      </p>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">GPK</span>
+          <span class="brand__text"><span class="brand__name">GP Kangra Notes</span></span>
+        </a>
+        <p style="margin-top:.75rem;max-width:34ch">
+          An independent student project collecting study material for
+          Government Polytechnic Kangra. Not an official college website.
+        </p>
+      </div>
+      <div>
+        <h2>Browse</h2>
+        <ul>
+          <li><a href="browse.html?dept=ce">Computer Engineering</a></li>
+          <li><a href="browse.html?dept=ee">Electrical Engineering</a></li>
+          <li><a href="browse.html?dept=ece">Electronics &amp; Communication</a></li>
+          <li><a href="browse.html?dept=me">Mechanical Engineering</a></li>
+          <li><a href="browse.html?dept=ie">Instrumentation Engineering</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contribute.html">Contribute notes</a></li>
+          <li><a href="https://www.gpkangra.edu.in" rel="noopener">Official college site</a></li>
+          <li><a href="https://www.hptechboard.com/" rel="noopener">HP Technical Board</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> GP Kangra Notes. Study material belongs to its respective authors.</p>
+      <p>Kangra, Himachal Pradesh</p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="search-dialog" id="search-dialog" aria-label="Search subjects">
+  <div class="search-dialog__head">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="search-input" type="search" placeholder="Search subjects and departments…" autocomplete="off" aria-label="Search subjects" aria-controls="search-results">
+  </div>
+  <ul class="search-results" id="search-results" role="listbox" aria-label="Search results"></ul>
+  <div class="search-dialog__foot">
+    <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+    <span><kbd>↵</kbd> open</span>
+    <span><kbd>Esc</kbd> close</span>
+  </div>
+</dialog>
+
+</body>
+</html>
