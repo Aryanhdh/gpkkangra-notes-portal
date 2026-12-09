@@ -1,0 +1,257 @@
+{
+  "$comment": "Single source of truth for the whole site. To add notes, add a resource to a subject. To add a subject, add an object to a semester's subjects array. No HTML edits required. See README.md.",
+  "updated": "2026-08-11",
+  "college": {
+    "name": "Government Polytechnic Kangra",
+    "short": "GP Kangra",
+    "established": 1992,
+    "predecessor": "Junior Technical School, established 1959",
+    "principal": "Er. Rajinder Singh Barwal",
+    "accreditation": "ISO 9001:2015",
+    "affiliation": "HP Takniki Shiksha Board (HPTSB)",
+    "phone": ["01892-265025", "01892-262285"],
+    "email": "gpckangra@gmail.com",
+    "address": "Govt. Polytechnic, Kangra, Distt. Kangra, Himachal Pradesh – 176001",
+    "website": "https://www.gpkangra.edu.in",
+    "board": "https://www.hptechboard.com/",
+    "hours": "Monday–Saturday, 9:00 AM – 5:20 PM",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3379.5278047379607!2d76.27318877615842!3d32.10904531782161!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391b4f86bdf7fbed%3A0xbc581ec7302a9cad!2sGovernment%20Polytechnic%2C%20Kangra!5e0!3m2!1sen!2sin!4v1701319006775!5m2!1sen!2sin",
+    "vision": "To produce highly competent technical manpower to match the dynamic environment of the global market, offering services to the industry and community ensuring a place for India in the select band of developed countries.",
+    "about": "Govt. Polytechnic College Kangra came into existence in 1992, with the upgradation of the erstwhile Junior Technical School established by the Punjab Government in 1959. The polytechnic has earned a reputation as one of the premier institutes of the state, producing technically competent, professionally proficient and socially relevant graduates for the industrial and technological world of work."
+  },
+  "resourceTypes": {
+    "notes": { "label": "Notes", "icon": "notes" },
+    "syllabus": { "label": "Syllabus", "icon": "syllabus" },
+    "practical": { "label": "Practical", "icon": "practical" },
+    "paper": { "label": "Question Paper", "icon": "paper" }
+  },
+  "departments": [
+    {
+      "id": "ce",
+      "name": "Computer Engineering",
+      "short": "CE",
+      "icon": "cpu",
+      "intake": 40,
+      "duration": "3 Years",
+      "blurb": "Programming, data structures, networks, databases and modern software practice.",
+      "semesters": [
+        { "n": 1, "subjects": [] },
+        { "n": 2, "subjects": [] },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "id": "dsa",
+              "name": "Digital System and Applications",
+              "code": "DSA",
+              "resources": [
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/Uvc3kCzB#PRdD-o6JDPb4u2R9qLFu98koQ8k3wjDTMaGEYnPJth0" }
+              ]
+            },
+            {
+              "id": "os",
+              "name": "Operating System",
+              "code": "OS",
+              "resources": [
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/g0gSEZTS#mbtFYLWh3ZAqQz370o7MU2oO69GtBLc0iPBfWld92Ac" }
+              ]
+            },
+            {
+              "id": "dccn",
+              "name": "Data Communications and Computer Networks",
+              "code": "DCCN",
+              "resources": [
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/Z4hTxQgL#LwfRg4A1xvXQmin95gFc3zpTnng9ELNvM3kfG-RCiXY" }
+              ]
+            },
+            {
+              "id": "it",
+              "name": "Information Technology",
+              "code": "IT",
+              "resources": [
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/5txyTayA#S55xEVzjYVYxm0407cK5IsXkwlxr6ivyBGu9OZmALuk" }
+              ]
+            },
+            {
+              "id": "apic",
+              "name": "Advance Programming Using C",
+              "code": "APIC",
+              "resources": [
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/Uvc3kCzB#PRdD-o6JDPb4u2R9qLFu98koQ8k3wjDTMaGEYnPJth0" }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "id": "coa",
+              "name": "Computer Organisation and Architecture",
+              "code": "COA",
+              "resources": [
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/g9ghkLYR#O1GHatrxvWQVMC4RtjploU2NPC94u88giT74Lb6XeC4" }
+              ]
+            },
+            {
+              "id": "wp",
+              "name": "Web Programming",
+              "code": "WP",
+              "resources": [
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/JxwCxYCa#wXmpigc8fdhnrHdZWK_17-WE24jked57YmDk08vQsLc" }
+              ]
+            },
+            {
+              "id": "se",
+              "name": "Software Engineering",
+              "code": "SE",
+              "resources": [
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/s1RWGAJT#3_qhnb2w6E3SwozXqzCa9KhIruiZCqhgJspVgn-cwmo" }
+              ]
+            },
+            {
+              "id": "rdbms",
+              "name": "Relational Database Management System",
+              "code": "RDBMS",
+              "resources": [
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/1kR1TKzI#JTnYsuy8_jhMhF8D04aehIt316XhHRtaan9zjfXIbBc" }
+              ]
+            },
+            {
+              "id": "dsuc",
+              "name": "Data Structures Using C",
+              "code": "DSUC",
+              "resources": [
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/whRiWarY#tcYYogkkivwynMCNsEYt6JnBMDgDX3tFLqsG4M2hywc" }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "id": "bmed",
+              "name": "Basics of Management and Entrepreneurship Development",
+              "code": "BMED",
+              "resources": [
+                { "type": "syllabus", "label": "Syllabus", "host": "mega", "url": "https://mega.nz/file/sj8DHRYR#snpt4i0Kr07t-u7oHVwWCbYfRxuLI6bUfs8oAC2eMqc" },
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/QnMGVJjB#TvPqr-nAEIzS58xmcziWqptxRQZrkUlPGGoG2cefDcs" }
+              ]
+            },
+            {
+              "id": "puj",
+              "name": "Programming Using Java",
+              "code": "PUJ",
+              "resources": [
+                { "type": "syllabus", "label": "Syllabus", "host": "mega", "url": "https://mega.nz/file/1qdkwKgC#-aRqTbNNtONEuI2YQJ8XyolUxKVK7vLHEzX28-KFVoE" },
+                { "type": "notes", "label": "All Notes", "host": "mega", "url": "https://mega.nz/file/VjsgEKoB#sMQvsjmoJjbW7d2yOvW38h_9QrtjlkhL1CD-2CY8L5IU" },
+                { "type": "practical", "label": "Practicals", "host": "mega", "url": "https://mega.nz/file/Vw4R3aTa#FCmXM0_YMEd-7bZ5C-YRQBj-qWCT1kGvprRs0CQAJ_A" }
+              ]
+            },
+            {
+              "id": "chp",
+              "name": "Computer Hardware and Peripherals",
+              "code": "CHP",
+              "resources": [
+                { "type": "syllabus", "label": "Syllabus", "host": "mega", "url": "https://mega.nz/file/BisDyAaQ#4Plr8UXGdgKuoB7A79jLiLUyRKxul5bDAdrmrLQwEPM" },
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/woRVHBbL#629G7hun4B9AaxAWHhhUpaqrC5LhH1x_Fa5bs2YYitY" },
+                { "type": "practical", "label": "Practicals", "host": "mega", "url": "https://mega.nz/file/V2FQmQAA#WmYDajN76XXOu523MqNIn23ronTQNZ6iI6OWNglYOoY" }
+              ]
+            },
+            {
+              "id": "dwh",
+              "name": "Data Warehousing and Data Mining",
+              "code": "DWDM",
+              "resources": [
+                { "type": "syllabus", "label": "Syllabus", "host": "mega", "url": "https://mega.nz/file/topBCDiS#MTqzBnzrjWsDPakBcGSgvCTbM-Wbs0KczruDt5rhIoM" },
+                { "type": "notes", "label": "Complete Notes", "host": "mega", "url": "https://mega.nz/file/Uvc3kCzB#PRdD-o6JDPb4u2R9qLFu98koQ8k3wjDTMaGEYnPJth0" }
+              ]
+            },
+            {
+              "id": "ga",
+              "name": "Graphics and Animation",
+              "code": "G&A",
+              "resources": [
+                { "type": "syllabus", "label": "Syllabus", "host": "mega", "url": "https://mega.nz/file/VxggyJqB#hxySI6qtUWvK8iPdq28fLcH2qr8zbldOVTKSOQRTXpw" },
+                { "type": "practical", "label": "Practical 1", "host": "mega", "url": "https://mega.nz/file/k9hgHbrA#ZhPtjQiqlx6d9onzqkJ1T_2XQ2SR8MW19KcrU6KT5sM" },
+                { "type": "practical", "label": "Practical 2", "host": "mega", "url": "https://mega.nz/file/ht5TGIBL#WHoawTC3BfIi-a9J_-pl7X1f_4bgBnGN710DtdtwhTU" },
+                { "type": "practical", "label": "Practical 3", "host": "mega", "url": "https://mega.nz/file/V4QVTbpT#dLsYnQ_kSd3LxS5iRKZbAuOVEjIctLbin835-cNtuC0" },
+                { "type": "practical", "label": "Practical 4", "host": "mega", "url": "https://mega.nz/file/khx3jITY#DY4m11DKejbzl7kQARPh2iXbwQOcK1hDBWK6jltwoHc" }
+              ]
+            }
+          ]
+        },
+        { "n": 6, "subjects": [] }
+      ]
+    },
+    {
+      "id": "ee",
+      "name": "Electrical Engineering",
+      "short": "EE",
+      "icon": "bolt",
+      "intake": 40,
+      "duration": "3 Years",
+      "blurb": "Power systems, machines, control and electrical installation practice.",
+      "semesters": [
+        { "n": 1, "subjects": [] },
+        { "n": 2, "subjects": [] },
+        { "n": 3, "subjects": [] },
+        { "n": 4, "subjects": [] },
+        { "n": 5, "subjects": [] },
+        { "n": 6, "subjects": [] }
+      ]
+    },
+    {
+      "id": "ece",
+      "name": "Electronics and Communication Engineering",
+      "short": "ECE",
+      "icon": "wave",
+      "intake": 40,
+      "duration": "3 Years",
+      "blurb": "Analog and digital electronics, signals, embedded systems and communication.",
+      "semesters": [
+        { "n": 1, "subjects": [] },
+        { "n": 2, "subjects": [] },
+        { "n": 3, "subjects": [] },
+        { "n": 4, "subjects": [] },
+        { "n": 5, "subjects": [] },
+        { "n": 6, "subjects": [] }
+      ]
+    },
+    {
+      "id": "me",
+      "name": "Mechanical Engineering",
+      "short": "ME",
+      "icon": "gear",
+      "intake": 40,
+      "duration": "3 Years",
+      "blurb": "Thermodynamics, manufacturing, machine design and workshop technology.",
+      "semesters": [
+        { "n": 1, "subjects": [] },
+        { "n": 2, "subjects": [] },
+        { "n": 3, "subjects": [] },
+        { "n": 4, "subjects": [] },
+        { "n": 5, "subjects": [] },
+        { "n": 6, "subjects": [] }
+      ]
+    },
+    {
+      "id": "ie",
+      "name": "Instrumentation Engineering",
+      "short": "IE",
+      "icon": "gauge",
+      "intake": 40,
+      "duration": "3 Years",
+      "blurb": "Measurement, sensors, process control and industrial automation.",
+      "semesters": [
+        { "n": 1, "subjects": [] },
+        { "n": 2, "subjects": [] },
+        { "n": 3, "subjects": [] },
+        { "n": 4, "subjects": [] },
+        { "n": 5, "subjects": [] },
+        { "n": 6, "subjects": [] }
+      ]
+    }
+  ]
+}
